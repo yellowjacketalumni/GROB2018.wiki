@@ -9,7 +9,7 @@ Design an autonomous free-flyer to inspect a spacecraft for damage from Micro-Me
 
 Primary Goals
 
-Develop an intelligent agent or group of agents inspired by nature that can detect Micro-Meteoroid Orbital Damage (MMOD) on spacecraft.
+Develop an intelligent agent or group of agents inspired by nature that can detect Micro-Meteoroid Orbital Debris (MMOD) damage on spacecraft.
 
 Objective for Agent(s)
 
