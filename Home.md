@@ -2,6 +2,11 @@
 
 ## Space Apps Challenge 2018 Development Effort
 
+### Challenge - Design By Nature
+https://2018.spaceappschallenge.org/challenges/can-you-build/design-based-nature-fusion/details
+
+Design an autonomous free-flyer to inspect a spacecraft for damage from Micro-Meteoroid and Orbital Debris (MMOD).
+
 Primary Goals
 
 Develop an intelligent agent or group of agents inspired by nature that can detect Micro-Meteoroid Orbital Damage (MMOD) on spacecraft.
@@ -13,3 +18,6 @@ Survey External Space Damage
 Inspiration from Nature
 
 Swarm Intelligence
+
+Resources
+
