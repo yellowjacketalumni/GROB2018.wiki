@@ -15,9 +15,10 @@ Objective for Agent(s)
 
 Survey External Space Damage
 
-Inspiration from Nature
+Inspirations from Nature:
 
 Swarm Intelligence
+Skin Detection (Advanced polymers for surface hulls)
 
 [Resources](https://github.com/yellowjacketalumni/GROB2018/wiki/Resources-and-Related-Work)
 
