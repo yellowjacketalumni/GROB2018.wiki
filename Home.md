@@ -1,4 +1,4 @@
-# GROB = Good Robots On Board
+# groB = Good Robots On Board
 
 ## Space Apps Challenge 2018 Development Effort
 
