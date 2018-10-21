@@ -19,5 +19,5 @@ Inspiration from Nature
 
 Swarm Intelligence
 
-Resources
+[Resources](https://github.com/yellowjacketalumni/GROB2018/wiki/Resources-and-Related-Work)
 
