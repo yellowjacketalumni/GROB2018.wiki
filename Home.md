@@ -18,7 +18,8 @@ Survey External Space Damage
 Inspirations from Nature:
 
 Swarm Intelligence  
-Skin Detection (Advanced polymers for surface hulls)
+Skin Detection (Advanced polymers for surface hulls)  
+Visual & Non-visual Sensing Characteristics (Optical/IR/SAR)
 
 [Resources](https://github.com/yellowjacketalumni/GROB2018/wiki/Resources-and-Related-Work)
 
