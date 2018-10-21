@@ -8,7 +8,7 @@ This site is relevant to the work we are doing except in a terrestrial environme
 Plans that industry is considering the use of carbon fiber in space.
 
 3. Carbon Fiber Knitted Capacitive Touch Sensor  
-[Development of a Carbon Fiber Knitted Capacitive Touch Sensor](Vallett, R., Young, R., Knittel, C., Kim, Y., & Dion, G. (2016). Development of a Carbon Fiber Knitted Capacitive Touch Sensor. MRS Advances, 1(38), 2641-2651. doi:10.1557/adv.2016.498)   
+[[Development of a Carbon Fiber Knitted Capacitive Touch Sensor](Vallett, R., Young, R., Knittel, C., Kim, Y., & Dion, G. (2016). Development of a Carbon Fiber Knitted Capacitive Touch Sensor. MRS Advances, 1(38), 2641-2651. doi:10.1557/adv.2016.498)  ](https://www.cambridge.org/core/journals/mrs-advances/article/development-of-a-carbon-fiber-knitted-capacitive-touch-sensor/74B4956A180C8E6D39F54F8AC0E686C3)   
 Proof of concept for capacitive touch sensor woven into carbon fiber compositis.
 
 4. Bio-Inspired Carbon Fiber Application  
