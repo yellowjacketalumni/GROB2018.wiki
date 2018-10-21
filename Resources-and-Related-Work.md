@@ -14,5 +14,5 @@ Proof of concept for capacitive touch sensor woven into carbon fiber compositis.
 4. Bio-Inspired Carbon Fiber Application  
 [Bioinspired Flexible and Highly Responsive Dual-Mode Strain/Magnetism Composite Sensor Pei Huang, Yuan-Qing Li, Xiao-Guang Yu, Wei-Bin Zhu, Shu-Yan Nie, Hao Zhang, Jin-Rui Liu, Ning Hu, and Shao-Yun Fu ACS Applied Materials & Interfaces 2018 10 (13), 11197-11203 DOI: 10.1021/acsami.8b00250](https://pubs.acs.org/doi/abs/10.1021/acsami.8b00250?journalCode=aamick)  
 This project use inspriation from biology for the development of carbon fiber composite sensor
-
-5. 
+  
+5. [Perceptron](https://towardsdatascience.com/what-the-hell-is-perceptron-626217814f53)
